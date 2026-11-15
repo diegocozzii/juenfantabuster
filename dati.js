@@ -6,7 +6,7 @@ const SQUADRE_INFO = {
     crediti: 0,
     por: ["Meret", "Provedel", "Paleari"],
     dif: ["Zortea", "Tavares N.", "Ramon", "Bellanova", "Badiashile", "Gabbia", "Bernasconi", "Miranda J."],
-    cen: ["Zambo Anguissa", "Samardzic", "Cissè A.", "Caqueret", "Gudmundsson A.", "Ricci S.", "Thorstvedt"],
+    cen: ["Zambo Anguissa", "Samardzic", "Cissè A.", "Caqueret", "Gudmundsson A.", "Ricci S.", "Thorstvedt", "Messias"],
     att: ["Kean", "Thuram", "Douvikas", "De Ketelaere", "Maldini", "Pinamonti"]
   },
   "NDICKAZZATE": {
@@ -15,7 +15,7 @@ const SQUADRE_INFO = {
     crediti: 21,
     por: ["Okoye", "Bijlow", "Stolz"],
     dif: ["Spinazzola", "Ostigard", "Gila", "Vojvoda", "Stones", "Halhal", "Cambiaso"],
-    cen: ["Rabiot", "Orsolini", "Isaksen", "Ederson D.S.", "Taylor K.", "Perrone", "Vergara", "Gonzalez N."],
+    cen: ["Rabiot", "Orsolini", "Isaksen", "Vlasic", "Taylor K.", "Perrone", "Vergara", "Gonzalez N."],
     att: ["Adams C.", "Bowie", "Malen", "Cutrone", "Soulè", "Dia"]
   },
   "JAGERBOMBERAS": {
@@ -43,16 +43,16 @@ const SQUADRE_INFO = {
     por: ["Muric", "Vicario", "De Gea"],
     dif: ["Hermoso", "Bremer", "Vasquez", "Di Lorenzo", "Lucumi", "Pavard", "Buongiorno", "Mina"],
     cen: ["Mora", "Paz N.", "De Bruyne", "Chukwueze", "Lobotka", "Ferguson", "Fagioli", "Thuram K."],
-    att: ["Tourè E.", "Hojlund", "Diao", "Raspadori", "Santos A.", "Ekhator"]
+    att: ["Colombo", "Hojlund", "Diao", "Raspadori", "Santos A.", "Ekhator"]
   },
   "TOTORÍINO": {
     presidente: "Prave",
     motto: "Jeffrey Epstein",
     crediti: 7,
-    por: ["Maignan", "Mandas"],
+    por: ["Maignan", "Mandas", "Palmisani"],
     dif: ["Rrahmani", "Pavlovic", "Celik", "Dodò", "Zappacosta", "Jimenez A.", "Gaspar K.", "Spence"],
     cen: ["Zaccagni", "Calò", "Diouf", "Barella", "Conceicao", "Saelemaekers", "Mastantuono", "Liberali"],
-    att: ["Piccoli", "Martinez L.", "Colombo", "Esposito Se.", "Kevin Carlos"]
+    att: ["Piccoli", "Martinez L.", "Tourè E.", "Esposito Se.", "Kevin Carlos", "Sulemana K."]
   },
   "YOUNG GIRLS": {
     presidente: "Manno",
@@ -67,15 +67,35 @@ const SQUADRE_INFO = {
     presidente: "Marra",
     motto: "pdor figlio di kmher",
     crediti: 14,
-    por: ["Butez", "Stankovic F."],
+    por: ["Butez", "Stankovic F.", "Montipò"],
     dif: ["Delprato", "Solet", "Couto", "Bisseck", "Bartesaghi", "Carlos Augusto", "Kristensen T.", "Martin"],
-    cen: ["Jones C.", "Vlasic", "Zielinski", "Bernardeschi", "Casadei", "Mandragora", "McTominay", "Moreira", "Varela G."],
+    cen: ["Jones C.", "Ederson D.S.", "Zielinski", "Bernardeschi", "Casadei", "Mandragora", "McTominay", "Moreira", "Varela G."],
     att: ["Pellegrino M.", "Ramos G.", "Castro S.", "Laurienté", "Simeone"]
   }
 };
 
 // 2. BACHECA CALCIOMERCATO
 const CALCIOMERCATO = [
+  {
+    status: "🚨 HERE WE GO! - SCAMBIO BOMBER FINESTRA NAZIONALI",
+    data: "Finestra Scambi - Pausa Nazionali (Post 9ª Giornata)",
+    squadraA: "TOTORÍINO",
+    squadraB: "VANNACHESTER CITY",
+    dettagli: `
+      • <strong>TOTORÍINO riceve:</strong> Tourè E. (A, Parma)<br>
+      • <strong>VANNACHESTER CITY riceve:</strong> Colombo (A, Genoa)
+    `
+  },
+  {
+    status: "🚨 HERE WE GO! - SCAMBIO CENTROCAMPO FINESTRA NAZIONALI",
+    data: "Finestra Scambi - Pausa Nazionali (Post 9ª Giornata)",
+    squadraA: "NDICKAZZATE",
+    squadraB: "BORUSSIA PDORTMUND",
+    dettagli: `
+      • <strong>NDICKAZZATE riceve:</strong> Vlasic (C, Torino)<br>
+      • <strong>BORUSSIA PDORTMUND riceve:</strong> Ederson D.S. (C, Atalanta)
+    `
+  },
   {
     status: "🚨 HERE WE GO! - MAXI SCAMBIO POST-ASTA",
     data: "Post Asta Iniziale (Pre-Campionato)",

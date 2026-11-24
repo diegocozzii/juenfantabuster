@@ -479,6 +479,46 @@ const TOP_FLOP_ROUNDS = {
         { name: "Laurientè", team: "BPD", fv: "5.0", panca: true }
       ]
     }
+  },
+  10: {
+    top11: {
+      por: [{ name: "Mandas", team: "TOT", fv: "7.5 🧤", panca: false }],
+      dif: [
+        { name: "Ramon", team: "SCR", fv: "11.5 ⚽", panca: false },
+        { name: "Wesley", team: "ETT", fv: "11.0", panca: false },
+        { name: "Zortea", team: "SCR", fv: "9.0 ⚽", panca: false }
+      ],
+      cen: [
+        { name: "McTominay", team: "BPD", fv: "11.0 ⚽", panca: false },
+        { name: "Zaniolo", team: "ETT", fv: "11.0 ⚽", panca: true },
+        { name: "Pulisic", team: "YG", fv: "10.5 ⚽", panca: false },
+        { name: "Rabiot", team: "NDI", fv: "10.5", panca: false }
+      ],
+      att: [
+        { name: "Malen", team: "NDI", fv: "22.0 ⚽⚽⚽⚽", panca: false },
+        { name: "Esposito F.P.", team: "JAG", fv: "17.0 ⚽⚽⚽", panca: false },
+        { name: "Varela G.", team: "BPD", fv: "15.0 ⚽⚽", panca: false }
+      ]
+    },
+    flop11: {
+      por: [{ name: "Sportiello", team: "ETT", fv: "1.5", panca: true }],
+      dif: [
+        { name: "Scalvini", team: "ETT", fv: "3.5 🟨", panca: false },
+        { name: "Dragusin", team: "ETT", fv: "4.0 🟨", panca: false },
+        { name: "Halhal", team: "NDI", fv: "4.0", panca: true }
+      ],
+      cen: [
+        { name: "Zappacosta", team: "TOT", fv: "4.5 🟨", panca: false },
+        { name: "Calò", team: "TOT", fv: "4.5 🟨", panca: false },
+        { name: "Mastantuono", team: "TOT", fv: "5.0", panca: false },
+        { name: "Jones C.", team: "BPD", fv: "5.0", panca: true }
+      ],
+      att: [
+        { name: "Esposito Se.", team: "TOT", fv: "5.0", panca: false },
+        { name: "Adams A.", team: "JAG", fv: "5.0", panca: false },
+        { name: "Pellegrino M.", team: "BPD", fv: "5.0", panca: false }
+      ]
+    }
   }
 };
 
@@ -759,6 +799,48 @@ const GAZZETTA_DATA = {
       { nome: "FC SCROTONE", voto: "7.5", commento: "Cissè e Thuram piegano il Totoríino: 3 punti d'oro per la classifica di Festa." },
       { nome: "JAGERBOMBERAS", voto: "7", commento: "Nico resiste contro il Borussia e strappa un 1-1 prezioso per il morale." },
       { nome: "TOTORÍINO", voto: "4.5", commento: "60 punti totali e zero gol segnati: passo falso netto per Prave." }
+    ]
+  },
+  10: {
+    titolo: "STORIA SCRITTA: 97 PUNTI NDICKAZZATE! MALEN POKER DA 22 PT E 6-3 AL BORUSSIA, TRIPLETE ESPOSITO PER NICO",
+    sommario: "La 10ª giornata riscrive ogni record della Juenfantabuster: Campa dematerializza il primato precedente stampando uno stratosferico 97 sul campo del Borussia Pdortmund (3-6) trascinato dai 4 gol di Malen! Jagerbomberas rinasce battendo Ste 3-2 con la tripletta di Esposito F.P., Scrotone stende Ciotto 2-0 e le Young Girls passano sul campo del Totoríino.",
+    mvps: [
+      {
+        nome: "Malen (Ndickazzate)",
+        punti: "22.0",
+        motivazione: "Poker leggendario e fantavoto da 22: una prestazione extraterrestre che fa crollare la capolista a domicilio e consegna il record di lega a Campa!"
+      },
+      {
+        nome: "Esposito F.P. (Jagerbomberas)",
+        punti: "17.0",
+        motivazione: "Tripletta monumentale per scacciare la crisi di Nico e piegare il Vannachester City al fotofinish."
+      }
+    ],
+    topScore: { squadra: "NDICKAZZATE", punti: "97.0" },
+    fantasfiga: {
+      squadra: "BORUSSIA PDORTMUND (79.5 pt - Sconfitto 3-6)",
+      descrizione: "Marra sfiora gli 80 punti con la doppietta di Varela G. (15) e il gol di McTominay (11), un punteggio con cui avrebbe vinto quasi ovunque, ma si trova davanti un Malen in modalità dio del calcio che guida Campa fino all'irreale soglia dei 97 punti!"
+    },
+    gufataPanchina: [
+      {
+        mister: "FC ETTANERA",
+        rimpianto: "Perde 2-0 contro Festa lasciando in panchina Zaniolo con gol e voto 11!"
+      },
+      {
+        mister: "BORUSSIA PDORTMUND",
+        rimpianto: "Ramos G. timbra il gol e prende 10 in panchina, mentre Butez para un rigore (7) a guardare Stankovic che ne subisce 4."
+      },
+      {
+        mister: "YOUNG GIRLS",
+        rimpianto: "Vince 2-0 sul Totoríino, ma tra le riserve aveva pure Milinkovic-Savic (7 con rigore parato) e Rowe (7.5)."
+      }
+    ],
+    pagellone: [
+      { nome: "NDICKAZZATE", voto: "10 E LODE", commento: "97 punti da libro dei Guinness, 6 gol al Borussia e Malen da 22: leggenda assoluta." },
+      { nome: "JAGERBOMBERAS", voto: "8.5", commento: "Esposito F.P. formato tripletta e Kolo Muani glaciale dal dischetto: Nico torna a ruggire." },
+      { nome: "FC SCROTONE", voto: "8", commento: "De Ketelaere doppietta e difesa goleador con Ramon e Zortea: 2-0 solido a casa di Ciotto." },
+      { nome: "YOUNG GIRLS", voto: "7.5", commento: "Frattesi e Pulisic non perdonano: vittoria pulita e vetta della classifica." },
+      { nome: "TOTORÍINO", voto: "4.5", commento: "57 punti complessivi e zero gol segnati: Prave fermo al palo." }
     ]
   }
 };
@@ -2938,6 +3020,299 @@ const MATCH_DATA = {
           { r: "D", name: "Chalobah T.", v: "-", fv: "-" },
           { r: "D", name: "Hien", v: "-", fv: "-" },
           { r: "C", name: "Atta", v: "-", fv: "-" }
+        ]
+      }
+    }
+  ],
+  10: [
+    // MATCH 1: TOTORÍINO vs YOUNG GIRLS (0 - 2)
+    {
+      home: "TOTORÍINO", away: "YOUNG GIRLS", score: "0 - 2", homeFanta: "57", awayFanta: "74",
+      home11: {
+        modulo: "3-5-2",
+        por: [{ name: "Mandas", v: "6.5", fv: "7.5 🧤" }],
+        dif: [
+          { name: "Spence", v: "5.5", fv: "5.5" },
+          { name: "Zappacosta", v: "5", fv: "4.5 🟨" },
+          { name: "Jimenez A.", v: "5", fv: "5" }
+        ],
+        cen: [
+          { name: "Zaccagni", v: "-", fv: "-" },
+          { name: "Liberali", v: "6", fv: "6" },
+          { name: "Barella (C)", v: "7", fv: "7" },
+          { name: "Calò", v: "5", fv: "4.5 🟨" },
+          { name: "Mastantuono", v: "5", fv: "5" }
+        ],
+        att: [
+          { name: "Esposito Se.", v: "5", fv: "5" },
+          { name: "Adams C.", v: "6", fv: "6" }
+        ],
+        bench: [
+          { r: "P", name: "Maignan", v: "6", fv: "5" },
+          { r: "D", name: "Gaspar K.", v: "-", fv: "-" },
+          { r: "C", name: "Saelemaekers", v: "-", fv: "-" },
+          { r: "D", name: "Dodò", v: "-", fv: "-" },
+          { r: "C", name: "Conceicao", v: "-", fv: "-" },
+          { r: "C", name: "Diouf", v: "-", fv: "-" },
+          { r: "A", name: "Tourè E.", v: "6", fv: "6 (Sub)" },
+          { r: "A", name: "Kevin Carlos", v: "-", fv: "-" },
+          { r: "A", name: "Martinez L.", v: "SV", fv: "SV" },
+          { r: "D", name: "Rrahmani", v: "6.5", fv: "6.5" },
+          { r: "A", name: "Sulemana K.", v: "-", fv: "-" },
+          { r: "D", name: "Celik", v: "6", fv: "6" }
+        ]
+      },
+      away11: {
+        modulo: "3-5-2",
+        por: [{ name: "Svilar", v: "7", fv: "6" }],
+        dif: [
+          { name: "Akanji", v: "6", fv: "6" },
+          { name: "Bastoni", v: "5", fv: "5" },
+          { name: "Tiago Gabriel", v: "5.5", fv: "5.5" }
+        ],
+        cen: [
+          { name: "Frattesi", v: "7", fv: "10 ⚽" },
+          { name: "Politano", v: "6.5", fv: "6.5" },
+          { name: "Pulisic", v: "7.5", fv: "10.5 ⚽" },
+          { name: "Modric", v: "7", fv: "7" },
+          { name: "Cristante", v: "6.5", fv: "6.5" }
+        ],
+        att: [
+          { name: "Krstovic (C)", v: "5.5", fv: "5.5" },
+          { name: "Dybala", v: "6", fv: "6" }
+        ],
+        bench: [
+          { r: "P", name: "Milinkovic-Savic", v: "6", fv: "7 🧤" },
+          { r: "D", name: "Mancini", v: "6.5", fv: "6.5" },
+          { r: "D", name: "Valeri", v: "5", fv: "4.5 🟨" },
+          { r: "D", name: "N'Dicka", v: "6.5", fv: "6.5" },
+          { r: "C", name: "Baldanzi", v: "6", fv: "6" },
+          { r: "C", name: "Rowe", v: "6.5", fv: "7.5" },
+          { r: "A", name: "Scamacca", v: "SV", fv: "SV" },
+          { r: "A", name: "Yeboah J.", v: "5.5", fv: "5.5" },
+          { r: "A", name: "Berardi", v: "5", fv: "5" },
+          { r: "C", name: "Rodriguez Je.", v: "-", fv: "-" },
+          { r: "A", name: "Raimondo", v: "-", fv: "-" },
+          { r: "D", name: "Kossounou", v: "-", fv: "-" }
+        ]
+      }
+    },
+
+    // MATCH 2: FC ETTANERA vs FC SCROTONE (0 - 2)
+    {
+      home: "FC ETTANERA", away: "FC SCROTONE", score: "0 - 2", homeFanta: "65.5", awayFanta: "76",
+      home11: {
+        modulo: "3-5-2",
+        por: [{ name: "Carnesecchi", v: "-", fv: "-" }],
+        dif: [
+          { name: "Dragusin", v: "4.5", fv: "4 🟨" },
+          { name: "Wesley", v: "8", fv: "11" },
+          { name: "Scalvini", v: "4", fv: "3.5 🟨" }
+        ],
+        cen: [
+          { name: "Orsolini (C)", v: "5.5", fv: "5.5" },
+          { name: "Ekkelenkamp", v: "6", fv: "6" },
+          { name: "Isaksen", v: "6.5", fv: "7.5" },
+          { name: "Alajbegovic", v: "5.5", fv: "5.5" },
+          { name: "Baturina", v: "6.5", fv: "6.5" }
+        ],
+        att: [
+          { name: "Davis K.", v: "-", fv: "-" },
+          { name: "Ghedjemis", v: "5.5", fv: "5.5" }
+        ],
+        bench: [
+          { r: "P", name: "Skorupski", v: "6.5", fv: "5.5 (Sub)" },
+          { r: "P", name: "Sportiello", v: "5.5", fv: "1.5" },
+          { r: "D", name: "Molina N.", v: "5.5", fv: "5.5" },
+          { r: "D", name: "Valdepenas", v: "5.5", fv: "5.5" },
+          { r: "C", name: "Bernabè", v: "-", fv: "-" },
+          { r: "C", name: "Zaniolo", v: "7", fv: "11 ⚽" },
+          { r: "A", name: "Boga", v: "SV", fv: "SV" },
+          { r: "A", name: "Bowie", v: "5.5", fv: "5.5 (Sub)" },
+          { r: "A", name: "Bobcek", v: "-", fv: "-" },
+          { r: "D", name: "Chalobah T.", v: "-", fv: "-" },
+          { r: "D", name: "Hien", v: "-", fv: "-" },
+          { r: "C", name: "Atta", v: "-", fv: "-" }
+        ]
+      },
+      away11: {
+        modulo: "4-3-3",
+        por: [{ name: "Meret", v: "-", fv: "-" }],
+        dif: [
+          { name: "Zortea", v: "6", fv: "9 ⚽" },
+          { name: "Gabbia", v: "-", fv: "-" },
+          { name: "Ramon", v: "7.5", fv: "11.5 ⚽" },
+          { name: "Bellanova", v: "5", fv: "5" }
+        ],
+        cen: [
+          { name: "Zambo Anguissa", v: "6", fv: "5.5 🟨" },
+          { name: "Messias", v: "6.5", fv: "7.5" },
+          { name: "Cissè A.", v: "7", fv: "9.5 ⚽🟨" }
+        ],
+        att: [
+          { name: "De Ketelaere (C)", v: "7.5", fv: "14.5 ⚽⚽" },
+          { name: "Pinamonti", v: "6", fv: "6" },
+          { name: "Douvikas", v: "6", fv: "6" }
+        ],
+        bench: [
+          { r: "P", name: "Provedel", v: "-", fv: "-" },
+          { r: "P", name: "Paleari", v: "-", fv: "-" },
+          { r: "A", name: "Maldini", v: "6.5", fv: "6.5" },
+          { r: "C", name: "Samardzic", v: "-", fv: "-" },
+          { r: "C", name: "Caqueret", v: "-", fv: "-" },
+          { r: "C", name: "Thorstvedt", v: "5.5", fv: "5 🟨" },
+          { r: "C", name: "Gudmundsson A.", v: "-", fv: "-" },
+          { r: "A", name: "Kean", v: "-", fv: "-" },
+          { r: "A", name: "Thuram", v: "7", fv: "8" },
+          { r: "D", name: "Miranda J.", v: "-", fv: "-" },
+          { r: "D", name: "Bernasconi", v: "SV", fv: "SV" },
+          { r: "C", name: "Ricci S.", v: "6", fv: "6" }
+        ]
+      }
+    },
+
+    // MATCH 3: JAGERBOMBERAS vs VANNACHESTER CITY (3 - 2)
+    {
+      home: "JAGERBOMBERAS", away: "VANNACHESTER CITY", score: "3 - 2", homeFanta: "81", awayFanta: "74.5",
+      home11: {
+        modulo: "4-3-3",
+        por: [{ name: "Martinez Jo.", v: "7", fv: "3" }],
+        dif: [
+          { name: "Kempf", v: "6", fv: "6" },
+          { name: "Gallo", v: "5", fv: "5" },
+          { name: "Valle", v: "SV", fv: "SV" },
+          { name: "Dimarco (C)", v: "6.5", fv: "7.5" }
+        ],
+        cen: [
+          { name: "Calhanoglu", v: "6.5", fv: "6.5" },
+          { name: "Konè M.", v: "6.5", fv: "6.5" },
+          { name: "McKennie", v: "6.5", fv: "6.5" }
+        ],
+        att: [
+          { name: "Esposito F.P.", v: "8", fv: "17 ⚽⚽⚽" },
+          { name: "Kolo Muani", v: "7", fv: "10 ⚽" },
+          { name: "Adams A.", v: "5", fv: "5" }
+        ],
+        bench: [
+          { r: "P", name: "Falcone", v: "6", fv: "3" },
+          { r: "P", name: "Caprile", v: "6.5", fv: "4.5" },
+          { r: "D", name: "Obert", v: "5.5", fv: "5.5 (Sub)" },
+          { r: "D", name: "Kelly L.", v: "6.5", fv: "6.5" },
+          { r: "D", name: "Marusic", v: "-", fv: "-" },
+          { r: "C", name: "Douglas Luiz", v: "5.5", fv: "5.5" },
+          { r: "C", name: "Mkhitaryan", v: "6", fv: "6" },
+          { r: "C", name: "Odgaard", v: "6", fv: "6" },
+          { r: "C", name: "Adzic", v: "-", fv: "-" },
+          { r: "A", name: "Vitinha O.", v: "6", fv: "6" },
+          { r: "A", name: "Zapata D.", v: "6", fv: "6" },
+          { r: "A", name: "Bonny", v: "-", fv: "-" }
+        ]
+      },
+      away11: {
+        modulo: "4-4-2",
+        por: [{ name: "Vicario", v: "6", fv: "7 🧤" }],
+        dif: [
+          { name: "Lucumi", v: "-", fv: "-" },
+          { name: "Bremer", v: "6.5", fv: "6.5" },
+          { name: "Hermoso", v: "6.5", fv: "6.5" },
+          { name: "Vasquez", v: "6.5", fv: "6.5" }
+        ],
+        cen: [
+          { name: "Mora", v: "7", fv: "10 ⚽" },
+          { name: "Paz N. (C)", v: "6", fv: "6" },
+          { name: "De Bruyne", v: "6.5", fv: "6.5" },
+          { name: "Fagioli", v: "-", fv: "-" }
+        ],
+        att: [
+          { name: "Colombo", v: "SV", fv: "SV" },
+          { name: "Hojlund", v: "6", fv: "6" }
+        ],
+        bench: [
+          { r: "P", name: "De Gea", v: "5.5", fv: "2.5" },
+          { r: "P", name: "Muric", v: "6", fv: "4" },
+          { r: "D", name: "Pavard", v: "5.5", fv: "5.5 (Sub)" },
+          { r: "D", name: "Mina", v: "-", fv: "-" },
+          { r: "D", name: "Di Lorenzo", v: "-", fv: "-" },
+          { r: "C", name: "Ferguson", v: "6", fv: "6 (Sub)" },
+          { r: "C", name: "Chukwueze", v: "-", fv: "-" },
+          { r: "C", name: "Lobotka", v: "-", fv: "-" },
+          { r: "A", name: "Ekhator", v: "-", fv: "-" },
+          { r: "A", name: "Diao", v: "-", fv: "-" },
+          { r: "A", name: "Raspadori", v: "6", fv: "6 (Sub)" },
+          { r: "A", name: "Santos A.", v: "-", fv: "-" }
+        ]
+      }
+    },
+
+    // MATCH 4: BORUSSIA PDORTMUND vs NDICKAZZATE (3 - 6)
+    {
+      home: "BORUSSIA PDORTMUND", away: "NDICKAZZATE", score: "3 - 6", homeFanta: "79.5", awayFanta: "97",
+      home11: {
+        modulo: "4-3-3",
+        por: [{ name: "Stankovic F.", v: "6", fv: "2" }],
+        dif: [
+          { name: "Carlos Augusto", v: "5.5", fv: "5 🟨" },
+          { name: "Bisseck", v: "-", fv: "-" },
+          { name: "Delprato", v: "5", fv: "5" },
+          { name: "Couto", v: "7", fv: "9" }
+        ],
+        cen: [
+          { name: "McTominay", v: "7", fv: "11 ⚽" },
+          { name: "Moreira", v: "7", fv: "8" },
+          { name: "Zielinski", v: "-", fv: "-" }
+        ],
+        att: [
+          { name: "Pellegrino M.", v: "5", fv: "5" },
+          { name: "Varela G. (C)", v: "8", fv: "15 ⚽⚽" },
+          { name: "Laurientè", v: "6", fv: "6" }
+        ],
+        bench: [
+          { r: "P", name: "Butez", v: "6", fv: "7 🧤" },
+          { r: "D", name: "Solet", v: "6", fv: "5.5 🟨 (Sub)" },
+          { r: "D", name: "Bartesaghi", v: "6", fv: "6" },
+          { r: "D", name: "Kristensen T.", v: "-", fv: "-" },
+          { r: "D", name: "Martin", v: "-", fv: "-" },
+          { r: "C", name: "Bernardeschi", v: "6", fv: "5.5 🟨 (Sub)" },
+          { r: "C", name: "Ederson D.S.", v: "5.5", fv: "5.5" },
+          { r: "C", name: "Jones C.", v: "5", fv: "5" },
+          { r: "A", name: "Castro S.", v: "-", fv: "-" },
+          { r: "A", name: "Ramos G.", v: "7", fv: "10 ⚽" },
+          { r: "A", name: "Simeone", v: "6", fv: "6" },
+          { r: "C", name: "Mandragora", v: "5.5", fv: "5.5" }
+        ]
+      },
+      away11: {
+        modulo: "4-4-2",
+        por: [{ name: "Bijlow", v: "6.5", fv: "7.5 🧤" }],
+        dif: [
+          { name: "Cambiaso", v: "6", fv: "6" },
+          { name: "Ostigard", v: "6.5", fv: "6.5" },
+          { name: "Gila", v: "6.5", fv: "6.5" },
+          { name: "Vojvoda", v: "SV", fv: "SV" }
+        ],
+        cen: [
+          { name: "Da Cunha", v: "7", fv: "10 ⚽" },
+          { name: "Perrone", v: "6", fv: "6" },
+          { name: "Taylor K.", v: "7", fv: "8" },
+          { name: "Rabiot", v: "7.5", fv: "10.5" }
+        ],
+        att: [
+          { name: "Soulè", v: "6.5", fv: "6.5" },
+          { name: "Malen (C)", v: "9", fv: "22 ⚽⚽⚽⚽" }
+        ],
+        bench: [
+          { r: "P", name: "Okoye", v: "6.5", fv: "5.5" },
+          { r: "D", name: "Halhal", v: "4", fv: "4 (Sub)" },
+          { r: "D", name: "Spinazzola", v: "6", fv: "6" },
+          { r: "D", name: "Stones", v: "-", fv: "-" },
+          { r: "C", name: "Vergara", v: "SV", fv: "SV" },
+          { r: "C", name: "Gonzalez N.", v: "-", fv: "-" },
+          { r: "C", name: "Colpani", v: "-", fv: "-" },
+          { r: "C", name: "Vlasic", v: "5.5", fv: "5.5" },
+          { r: "A", name: "Dovbyk", v: "-", fv: "-" },
+          { r: "A", name: "Cutrone", v: "-", fv: "-" },
+          { r: "A", name: "Piccoli", v: "SV", fv: "SV" },
+          { r: "A", name: "Dia", v: "-", fv: "-" }
         ]
       }
     }
